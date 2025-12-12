@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera pagina web</title>
+    <link rel="shortcut icon" href="uxui.ico">
+
+    <style>
+         body {
+            font-family: "Lucida Console", "Courier New", monospace;
+            background: linear-gradient(to right, rgb(189, 189, 255), rgb(255, 233, 236));
+            padding: 0;
+            margin: 0;
+        }
+
+        .container{
+            display: flex;
+            justify-content: center;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        li {
+            float: left;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover:not(.active) {
+            background-color: #111;
+        }
+
+        .active {
+            background-color: #92a4ff;
+        }
+
+        h1 {
+            background-color: black;
+            padding: 10px;
+            margin: 0;
+            color: #92a4ff;
+        }
+
+        table {
+            border-collapse: collapse;
+            border: 2px solid rgb(200, 200, 200);
+            letter-spacing: 1px;
+            font-size: 1.5rem;
+            background-color: #FFF;
+        }
+
+        td {
+            border: 1px solid rgb(190, 190, 190);
+            padding: 10px 20px;
+        }
+
+        th {
+            border: 1px solid rgb(190, 190, 190);
+            padding: 10px 20px;
+            background-color: rgb(162, 162, 162);
+        }
+
+        .footer {
+            background-color: #333;
+            color: #FFF;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi primera pagina web</h1>
+        <nav>
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+                <li><a href="Preferencias.html">Preferencias</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <h2 style="margin: 15px;">Preferencias</h2>
+    <hr>
+
+    <div class="container">
+        <table>
+            <colgroup>
+                <col style="background-color: aqua;">
+                <col>
+                <col>
+            </colgroup>
+            <th></th>
+            <th>Lo que me gusta</th>
+            <th>Lo que no me gusta</th>
+
+            <tr>
+                <td>Deportes</td>
+                <td>Entrenar</td>
+                <td>Voley</td>
+            </tr>
+            <tr>
+                <td>Comidas</td>
+                <td>Milanesas de pollo</td>
+                <td>Lentejas</td>
+            </tr>
+            <tr>
+                <td>Juegos</td>
+                <td>Juegos de terror</td>
+                <td>juegos de puzzles</td>
+            </tr>
+            <tr>
+                <td>Musica</td>
+                <td>Rock</td>
+                <td>Reggaeton</td>
+            </tr>
+            <tr>
+                <td>TV </td>
+                <td>Peliculas</td>
+                <td>Novelas</td>
+            </tr>
+
+
+        </table>
+    </div>
+
+    <footer class="footer">
+        Derechos reservados &copy; 2025
+    </footer>
+
+</body>
+
+</html>
